@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1777700263 source:d:\1lab3\carray-bt4\carray.cpp
+	"cArray.h"
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<climits>
+
+1777700446 d:\1lab3\carray-bt4\carray.h
+
+1777700345 source:d:\1lab3\carray-bt4\main.cpp
+	<iostream>
+	"cArray.h"
+	<string>
+

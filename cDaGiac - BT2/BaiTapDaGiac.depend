@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1777656568 source:d:\lab3.2oop\baitapdagiac\cdagiac.cpp
+	"cDaGiac.h"
+	<iostream>
+	<cmath>
+	<cstdlib>
+
+1777656568 d:\lab3.2oop\baitapdagiac\cdagiac.h
+	"cDiem.h"
+
+1777656568 d:\lab3.2oop\baitapdagiac\cdiem.h
+
+1777656568 source:d:\lab3.2oop\baitapdagiac\cdiem.cpp
+	"cDiem.h"
+	<iostream>
+	<cmath>
+
+1777685402 source:d:\lab3.2oop\baitapdagiac\main.cpp
+	"cDaGiac.h"
+	<iostream>
+

@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1777692321 source:d:\1lab3\cdsphanso\cdsphanso.cpp
+	"cDSPhanSo.h"
+	<iostream>
+
+1777692876 d:\1lab3\cdsphanso\cdsphanso.h
+	"cPhanSo.h"
+
+1777693496 d:\1lab3\cdsphanso\cphanso.h
+
+1777693496 source:d:\1lab3\cdsphanso\cphanso.cpp
+	"cPhanSo.h"
+	<iostream>
+	<cmath>
+
+1777692953 source:d:\1lab3\cdsphanso\main.cpp
+	"cDSPhanSo.h"
+	<iostream>
+

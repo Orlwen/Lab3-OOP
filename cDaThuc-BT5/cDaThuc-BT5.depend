@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1777709653 source:d:\1lab3\cdathuc-bt5\cdathuc.cpp
+	"cDaThuc.h"
+
+1777709195 d:\1lab3\cdathuc-bt5\cdathuc.h
+	<iostream>
+	<iomanip>
+	<cmath>
+
+1777709701 source:d:\1lab3\cdathuc-bt5\main.cpp
+	"cDaThuc.h"
+

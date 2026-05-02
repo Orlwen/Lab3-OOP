@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1777713315 source:d:\1lab3\ccandidate-bt6\ccandidate.cpp
+	"cCandidate.h"
+	<iostream>
+	<iomanip>
+
+1777713315 d:\1lab3\ccandidate-bt6\ccandidate.h
+	<string>
+
+1777713315 source:d:\1lab3\ccandidate-bt6\clistcandidate.cpp
+	"cListCandidate.h"
+	<iostream>
+	<iomanip>
+
+1777713315 d:\1lab3\ccandidate-bt6\clistcandidate.h
+	"cCandidate.h"
+	<vector>
+
+1777713315 source:d:\1lab3\ccandidate-bt6\main.cpp
+	"cListCandidate.h"
+	<iostream>
+

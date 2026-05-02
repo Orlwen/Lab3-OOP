@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1777715915 source:d:\1lab3\cnhanvienvp\cnhanvienvp.cpp
+	"cNhanVienVP.h"
+	<iostream>
+	<iomanip>
+	<ctime>
+
+1777715915 d:\1lab3\cnhanvienvp\cnhanvienvp.h
+	<string>
+
+1777715915 source:d:\1lab3\cnhanvienvp\main.cpp
+	"cListNhanVienVP.h"
+	<iostream>
+	<iomanip>
+
+1777715915 d:\1lab3\cnhanvienvp\clistnhanvienvp.h
+	"cNhanVienVP.h"
+
+1777716012 source:d:\1lab3\cnhanvienvp\clistnhanvienvp.cpp
+	"cListNhanVienVP.h"
+	<iostream>
+	<iomanip>
+

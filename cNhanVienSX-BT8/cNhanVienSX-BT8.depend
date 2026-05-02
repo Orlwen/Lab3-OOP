@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1777718968 source:d:\1lab3\cnhanviensx-bt8\clistnhanviensx.cpp
+	"cListNhanVienSX.h"
+
+1777718968 d:\1lab3\cnhanviensx-bt8\clistnhanviensx.h
+	"cNhanVienSX.h"
+
+1777718968 d:\1lab3\cnhanviensx-bt8\cnhanviensx.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1777718968 source:d:\1lab3\cnhanviensx-bt8\cnhanviensx.cpp
+	"cNhanVienSX.h"
+
+1777719229 source:d:\1lab3\cnhanviensx-bt8\main.cpp
+	"cListNhanVienSX.h"
+

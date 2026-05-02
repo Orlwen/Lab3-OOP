@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1777649281 source:d:\zzz code app codeblock\lab3.1\cdiem.cpp
+	"cDiem.h"
+	<iostream>
+	<cmath>
+
+1777649530 d:\zzz code app codeblock\lab3.1\cdiem.h
+
+1777650961 source:d:\zzz code app codeblock\lab3.1\ctamgiac.cpp
+	"cTamGiac.h"
+	<iostream>
+	<cmath>
+	<cstdlib>
+
+1777649530 d:\zzz code app codeblock\lab3.1\ctamgiac.h
+	"cDiem.h"
+	<string>
+
+1777649378 source:d:\zzz code app codeblock\lab3.1\main.cpp
+	<iostream>
+	<iomanip>
+	"cTamGiac.h"
+
